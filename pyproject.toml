@@ -1,0 +1,16 @@
+[project]
+name = "metric-anomaly-dossier"
+version = "0.1.0"
+description = "Agentic metric-anomaly investigation dossier using LangGraph. Synthetic data demo."
+requires-python = ">=3.11"
+dependencies = ["langgraph>=0.2.0"]
+
+[project.optional-dependencies]
+llm = ["langchain-anthropic>=0.2.0"]  # opt-in; not used by default demo
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:_BuildBackend"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
